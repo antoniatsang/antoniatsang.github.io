@@ -14,20 +14,21 @@ I can be contacted via [email].
 
 ----
 
+
+
 ### _Working Papers_ 
 <br/>
+**Secured Debt, Consumer Credit and the Gains from Financial Access** 
+
 **Inequality in the Consumer Credit Channel of Monetary Policy** 
 _with Sean Lavender and Leonardo Soriano de Alencar._
 
-_2025 Presentations: Annual Conference of the Banco Central do Brasil (Brasilia, Brazil); Workshop on Banking and Institutions (Strasbourg, France); Warwick Economics PhD Conference; Financial Management Association 2025 European Conference (Limassol, Cyprus); EFiC 2025 Conference in Banking and Corporate Finance (Rimini, Italy); 32nd Finance Forum (Pamplona, Spain);  Eleventh ECINEQ (The Society for the Study of Economic Inequality) Conference (Washington DC, USA); 52nd European Finance Association Annual Meeting (Paris, France)._
+_2025 Presentations: Annual Conference of the Banco Central do Brasil; Workshop on Banking and Institutions; Warwick Economics PhD Conference; Financial Management Association 2025 European Conference; EFiC 2025 Conference in Banking and Corporate Finance; 32nd Finance Forum;  Eleventh ECINEQ Conference; EFA 2025; EEA 2025._
 
 ----
 
 ### _Work in Progress_ 
 <br/>
-**Do Vulnerable Borrowers Bear the Costs of Monetary Policy?**<br/>
-_with Sean Lavender and Leonardo Soriano de Alencar._
-
 **Heterogeneous Monetary and Fiscal Policy Pass Through to Consumer Credit: Evidence from Brazil** <br/>
 _with Sean Lavender and Leonardo Soriano de Alencar, supported by the [Keynes Fund](https://www.keynesfund.econ.cam.ac.uk/projects/heterogeneous-monetary-and-fiscal-policy-pass-through-consumer-credit-evidence-brazil)._
 
