@@ -23,7 +23,7 @@ I can be contacted via [email].
 **Inequality in the Consumer Credit Channel of Monetary Policy** 
 _with Sean Lavender and Leonardo Soriano de Alencar, supported by the Cambridge Endowment for Research in Finance (CERF)._
 
-_2025 Presentations: Annual Conference of the Banco Central do Brasil; Workshop on Banking and Institutions; Warwick Economics PhD Conference; Financial Management Association 2025 European Conference; EFiC 2025 Conference in Banking and Corporate Finance; 32nd Finance Forum;  Eleventh ECINEQ Conference; EFA 2025; EEA 2025._
+_2025 Presentations: Annual Conference of the Banco Central do Brasil; 2025 Workshop on Banking and Institutions; Warwick Economics PhD Conference; FMA 2025 European Conference; EFiC 2025 Conference in Banking and Corporate Finance; 32nd Finance Forum;  Eleventh ECINEQ Conference; EFA 2025; EEA 2025._
 
 ----
 
